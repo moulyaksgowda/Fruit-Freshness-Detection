@@ -1,0 +1,4 @@
+venv/
+fruit_model.keras
+dataset/
+__pycache__/
